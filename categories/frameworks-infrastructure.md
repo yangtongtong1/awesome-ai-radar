@@ -1,57 +1,57 @@
 # Frameworks & Infrastructure
 
-> 训练、推理、部署与模型基础设施 · 更新时间：2026-12-18
+> 训练、推理、部署与模型基础设施 · 更新时间：2026-12-19
 
 共收录 49 个项目，以下展示前 49 个。
 
 | 仓库 | Stars | 7天 | 30天 | 语言 | 简介 |
 |---|---:|---:|---:|---|---|
-| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,224 | +0 | +0 | C++ | An Open Source Machine Learning Framework for Everyone |
-| [pytorch/pytorch](https://github.com/pytorch/pytorch) | 106,112 | +112 | +318 | Python | Tensors and Dynamic neural networks in Python with strong GPU acceleration |
-| [apache/airflow](https://github.com/apache/airflow) | 47,974 | +85 | +452 | Python | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows |
-| [dmlc/xgboost](https://github.com/dmlc/xgboost) | 29,097 | +29 | +110 | C++ | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow |
-| [fastai/fastai](https://github.com/fastai/fastai) | 28,296 | +6 | +24 | Jupyter Notebook | The fastai deep learning library |
-| [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | 31,526 | +23 | +76 | Python | Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. |
-| [PaddlePaddle/Paddle](https://github.com/PaddlePaddle/Paddle) | 24,155 | +0 | +9 | Python | PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice （『飞桨』核心框架，深度学习&机器学习高性能单机、分布式训练和跨平台部署） |
-| [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) | 22,041 | +8 | +39 | Python | Best Practices on Recommendation Systems |
-| [lightgbm-org/LightGBM](https://github.com/lightgbm-org/LightGBM) | 19,093 | +22 | +102 | C++ | A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks. |
-| [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) | 21,167 | +11 | +53 | — | A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning |
-| [ty4z2008/Qix](https://github.com/ty4z2008/Qix) | 15,262 | +2 | +14 | — | Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、Golang |
-| [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | 17,166 | +14 | +61 | Go | Workflow Engine for Kubernetes |
-| [apache/tvm](https://github.com/apache/tvm) | 13,965 | +17 | +59 | Python | Open Machine Learning Compiler Framework |
-| [deeplearning4j/deeplearning4j](https://github.com/deeplearning4j/deeplearning4j) | 14,300 | +1 | +20 | Java | Suite of tools for deploying and training deep learning models using the JVM. Highlights include model import for keras, tensorflow, and onnx/pytorch, a modular and tiny c++ library for running math code and a java based math library on top of the core c++ library. Also includes samediff: a pytorch/tensorflow like library for running deep learn... |
-| [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | 15,669 | +20 | +95 | Jupyter Notebook | Free MLOps course from DataTalks.Club. Register here 👇🏼 to get notified about the next cohort |
-| [tensorflow/tfjs](https://github.com/tensorflow/tfjs) | 19,157 | +0 | +0 | TypeScript | A WebGL accelerated JavaScript library for training and deploying ML models. |
-| [tracel-ai/burn](https://github.com/tracel-ai/burn) | 16,480 | +55 | +182 | Rust | Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability. |
-| [optuna/optuna](https://github.com/optuna/optuna) | 15,191 | +22 | +135 | Python | A hyperparameter optimization framework |
-| [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) | 9,761 | +15 | +104 | Java | An Application Framework for AI Engineering |
-| [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10,891 | +8 | +31 | C++ | WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices. |
-| [mage-ai/mage-ai](https://github.com/mage-ai/mage-ai) | 8,858 | +2 | +9 | Python | 🧙 Build, run, and manage data pipelines for integrating and transforming data. |
-| [flwrlabs/flower](https://github.com/flwrlabs/flower) | 7,246 | +3 | +32 | Python | Flower: A Friendly Federated AI Framework |
-| [koharu-rs/koharu](https://github.com/koharu-rs/koharu) | 7,055 | +69 | +360 | Rust | ML-powered manga translator, written in Rust. |
-| [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) | 4,737 | +103 | +600 | Python | Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill. |
-| [PetoiCamp/OpenCat-Quadruped-Robot](https://github.com/PetoiCamp/OpenCat-Quadruped-Robot) | 5,652 | +21 | +83 | C++ | An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-enhanced robotics application services, research, and DIY robotics kit development. |
+| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,247 | +0 | +0 | C++ | An Open Source Machine Learning Framework for Everyone |
+| [pytorch/pytorch](https://github.com/pytorch/pytorch) | 106,155 | +220 | +501 | Python | Tensors and Dynamic neural networks in Python with strong GPU acceleration |
+| [apache/airflow](https://github.com/apache/airflow) | 47,984 | +79 | +447 | Python | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows |
+| [dmlc/xgboost](https://github.com/dmlc/xgboost) | 29,103 | +34 | +111 | C++ | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow |
+| [fastai/fastai](https://github.com/fastai/fastai) | 28,297 | +6 | +25 | Jupyter Notebook | The fastai deep learning library |
+| [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | 31,525 | +16 | +75 | Python | Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. |
+| [PaddlePaddle/Paddle](https://github.com/PaddlePaddle/Paddle) | 24,155 | +0 | +8 | Python | PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice （『飞桨』核心框架，深度学习&机器学习高性能单机、分布式训练和跨平台部署） |
+| [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) | 22,042 | +10 | +39 | Python | Best Practices on Recommendation Systems |
+| [lightgbm-org/LightGBM](https://github.com/lightgbm-org/LightGBM) | 19,098 | +24 | +106 | C++ | A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks. |
+| [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) | 21,167 | +9 | +52 | — | A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning |
+| [ty4z2008/Qix](https://github.com/ty4z2008/Qix) | 15,264 | +4 | +15 | — | Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、Golang |
+| [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | 17,166 | +13 | +62 | Go | Workflow Engine for Kubernetes |
+| [apache/tvm](https://github.com/apache/tvm) | 13,966 | +19 | +57 | Python | Open Machine Learning Compiler Framework |
+| [deeplearning4j/deeplearning4j](https://github.com/deeplearning4j/deeplearning4j) | 14,300 | +5 | +21 | Java | Suite of tools for deploying and training deep learning models using the JVM. Highlights include model import for keras, tensorflow, and onnx/pytorch, a modular and tiny c++ library for running math code and a java based math library on top of the core c++ library. Also includes samediff: a pytorch/tensorflow like library for running deep learn... |
+| [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) | 15,674 | +23 | +94 | Jupyter Notebook | Free MLOps course from DataTalks.Club. Register here 👇🏼 to get notified about the next cohort |
+| [tensorflow/tfjs](https://github.com/tensorflow/tfjs) | 19,158 | +0 | +0 | TypeScript | A WebGL accelerated JavaScript library for training and deploying ML models. |
+| [tracel-ai/burn](https://github.com/tracel-ai/burn) | 16,485 | +55 | +182 | Rust | Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability. |
+| [optuna/optuna](https://github.com/optuna/optuna) | 15,195 | +25 | +136 | Python | A hyperparameter optimization framework |
+| [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) | 9,764 | +16 | +104 | Java | An Application Framework for AI Engineering |
+| [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) | 10,890 | +4 | +29 | C++ | WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices. |
+| [mage-ai/mage-ai](https://github.com/mage-ai/mage-ai) | 8,859 | +4 | +11 | Python | 🧙 Build, run, and manage data pipelines for integrating and transforming data. |
+| [flwrlabs/flower](https://github.com/flwrlabs/flower) | 7,248 | +6 | +33 | Python | Flower: A Friendly Federated AI Framework |
+| [koharu-rs/koharu](https://github.com/koharu-rs/koharu) | 7,083 | +83 | +347 | Rust | ML-powered manga translator, written in Rust. |
+| [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen) | 4,745 | +103 | +597 | Python | Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill. |
+| [PetoiCamp/OpenCat-Quadruped-Robot](https://github.com/PetoiCamp/OpenCat-Quadruped-Robot) | 5,653 | +20 | +82 | C++ | An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-enhanced robotics application services, research, and DIY robotics kit development. |
 | [PINTO0309/PINTO_model_zoo](https://github.com/PINTO0309/PINTO_model_zoo) | 4,663 | +6 | +20 | Python | A repository for storing models that have been inter-converted between various frameworks. Supported frameworks are TensorFlow, PyTorch, ONNX, OpenVINO, TFJS, TFTRT, TensorFlowLite (Float32/16/INT8), EdgeTPU, CoreML. |
-| [alicevision/AliceVision](https://github.com/alicevision/AliceVision) | 3,559 | +8 | +21 | C++ | 3D Computer Vision Framework |
-| [PaddlePaddle/PARL](https://github.com/PaddlePaddle/PARL) | 3,455 | +0 | +0 | Python | A high-performance distributed training framework for Reinforcement Learning |
+| [alicevision/AliceVision](https://github.com/alicevision/AliceVision) | 3,560 | +9 | +22 | C++ | 3D Computer Vision Framework |
+| [PaddlePaddle/PARL](https://github.com/PaddlePaddle/PARL) | 3,455 | +1 | +1 | Python | A high-performance distributed training framework for Reinforcement Learning |
 | [ARM-software/ComputeLibrary](https://github.com/ARM-software/ComputeLibrary) | 3,217 | +2 | +6 | C++ | The Compute Library is a set of computer vision and machine learning functions optimised for both Arm CPUs and GPUs using SIMD technologies. |
-| [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill) | 3,600 | +19 | +76 | Python | Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark |
-| [ARISE-Initiative/robosuite](https://github.com/ARISE-Initiative/robosuite) | 2,749 | +10 | +34 | Python | robosuite: A Modular Simulation Framework and Benchmark for Robot Learning |
+| [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill) | 3,604 | +21 | +76 | Python | Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark |
+| [ARISE-Initiative/robosuite](https://github.com/ARISE-Initiative/robosuite) | 2,754 | +15 | +38 | Python | robosuite: A Modular Simulation Framework and Benchmark for Robot Learning |
 | [QData/TextAttack](https://github.com/QData/TextAttack) | 3,489 | +2 | +5 | Python | TextAttack 🐙 is a Python framework for adversarial attacks, data augmentation, and model training in NLP https://textattack.readthedocs.io/en/master/ |
 | [tensorflow/lingvo](https://github.com/tensorflow/lingvo) | 2,871 | +1 | +2 | Python | Lingvo |
-| [sapientinc/HRM-Text](https://github.com/sapientinc/HRM-Text) | 2,453 | +25 | +119 | Python | HRM-Text is a 1B text generation model based on the HRM architecture, strengthened by task completion and latent space reasoning. |
-| [NVlabs/ProtoMotions](https://github.com/NVlabs/ProtoMotions) | 2,532 | +0 | +34 | Python | ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots. |
-| [Maa-NTE/MaaNTE](https://github.com/Maa-NTE/MaaNTE) | 2,850 | +6 | +0 | Python | MaaNTE. Nevertheless to Everless automatic assistant 异环小助手 |
-| [CVCUDA/CV-CUDA](https://github.com/CVCUDA/CV-CUDA) | 2,738 | +0 | +1 | C++ | CV-CUDA™ is an open-source, GPU accelerated library for cloud-scale image processing and computer vision. |
-| [xbpeng/MimicKit](https://github.com/xbpeng/MimicKit) | 2,463 | +3 | +24 | Python | A lightweight suite of motion imitation methods for training controllers. |
-| [BindsNET/bindsnet](https://github.com/BindsNET/bindsnet) | 1,706 | +0 | +0 | Python | Simulation of spiking neural networks (SNNs) using PyTorch. |
+| [sapientinc/HRM-Text](https://github.com/sapientinc/HRM-Text) | 2,456 | +26 | +118 | Python | HRM-Text is a 1B text generation model based on the HRM architecture, strengthened by task completion and latent space reasoning. |
+| [NVlabs/ProtoMotions](https://github.com/NVlabs/ProtoMotions) | 2,534 | +6 | +29 | Python | ProtoMotions is a GPU-accelerated simulation and learning framework for training physically simulated digital humans and humanoid robots. |
+| [Maa-NTE/MaaNTE](https://github.com/Maa-NTE/MaaNTE) | 2,849 | +4 | +23 | Python | MaaNTE. Nevertheless to Everless automatic assistant 异环小助手 |
+| [CVCUDA/CV-CUDA](https://github.com/CVCUDA/CV-CUDA) | 2,738 | +0 | +0 | C++ | CV-CUDA™ is an open-source, GPU accelerated library for cloud-scale image processing and computer vision. |
+| [xbpeng/MimicKit](https://github.com/xbpeng/MimicKit) | 2,465 | +5 | +24 | Python | A lightweight suite of motion imitation methods for training controllers. |
+| [BindsNET/bindsnet](https://github.com/BindsNET/bindsnet) | 1,707 | +0 | +0 | Python | Simulation of spiking neural networks (SNNs) using PyTorch. |
 | [meta-pytorch/tnt](https://github.com/meta-pytorch/tnt) | 1,724 | +0 | +1 | Python | A lightweight library for PyTorch training tools and utilities |
-| [CrispStrobe/CrispASR](https://github.com/CrispStrobe/CrispASR) | 882 | +22 | +63 | C++ | C++ ggml runtime hub for multilingual ASR and TTS models: Cohere Transcribe, Parakeet TDT, Voxtral, Canary 1B v2, etc, plus universal forced alignment, and more |
-| [VocaHQ/vocalinux](https://github.com/VocaHQ/vocalinux) | 1,083 | +10 | +53 | Python | Free, open-source, 100% offline voice dictation for Linux. Speak and type anywhere via whisper.cpp, Whisper & VOSK engines, GPU-accelerated, works on X11 + Wayland! |
-| [ChristopherKahler/paul](https://github.com/ChristopherKahler/paul) | 1,282 | +4 | +11 | JavaScript | Plan-Apply-Unify Loop — Structured AI-assisted development for Claude Code. Quality over speed-for-speed's-sake. |
+| [CrispStrobe/CrispASR](https://github.com/CrispStrobe/CrispASR) | 883 | +21 | +63 | C++ | C++ ggml runtime hub for multilingual ASR and TTS models: Cohere Transcribe, Parakeet TDT, Voxtral, Canary 1B v2, etc, plus universal forced alignment, and more |
+| [VocaHQ/vocalinux](https://github.com/VocaHQ/vocalinux) | 1,083 | +7 | +49 | Python | Free, open-source, 100% offline voice dictation for Linux. Speak and type anywhere via whisper.cpp, Whisper & VOSK engines, GPU-accelerated, works on X11 + Wayland! |
+| [ChristopherKahler/paul](https://github.com/ChristopherKahler/paul) | 1,283 | +5 | +11 | JavaScript | Plan-Apply-Unify Loop — Structured AI-assisted development for Claude Code. Quality over speed-for-speed's-sake. |
 | [k2-fsa/sherpa](https://github.com/k2-fsa/sherpa) | 1,032 | +0 | +9 | C++ | Speech-to-text server framework with next-gen Kaldi |
-| [TheStageAI/TheWhisper](https://github.com/TheStageAI/TheWhisper) | 918 | +3 | +13 | Python | Optimized Whisper models for streaming and on-device use |
-| [worldbench/DiffusionOPSD](https://github.com/worldbench/DiffusionOPSD) | 1,029 | +0 | +0 | Python | 🔥 On-Policy Self-Distillation in Diffusion Models |
+| [TheStageAI/TheWhisper](https://github.com/TheStageAI/TheWhisper) | 918 | +2 | +13 | Python | Optimized Whisper models for streaming and on-device use |
+| [worldbench/DiffusionOPSD](https://github.com/worldbench/DiffusionOPSD) | 1,014 | +0 | +0 | Python | 🔥 On-Policy Self-Distillation in Diffusion Models |
 | [Picovoice/speech-to-text-benchmark](https://github.com/Picovoice/speech-to-text-benchmark) | 699 | +0 | +0 | Python | speech to text benchmark framework |
 | [Visionary-Laboratory/visionary](https://github.com/Visionary-Laboratory/visionary) | 539 | +1 | +2 | Python | Visionary: The World Model Carrier Built on WebGPU-Powered Gaussian Splatting Platform |
 | [chairc/Integrated-Design-Diffusion-Model](https://github.com/chairc/Integrated-Design-Diffusion-Model) | 266 | +0 | +0 | Python | IDDM (Industrial, landscape, animate, latent diffusion), support LDM, DDPM, DDIM, PLMS, webui and distributed training. Pytorch实现扩散模型，生成模型，分布式训练 |

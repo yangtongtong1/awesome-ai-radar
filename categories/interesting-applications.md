@@ -1,29 +1,29 @@
 # Interesting Applications
 
-> 聊天机器人、自动化、WebUI 与有趣应用 · 更新时间：2026-12-18
+> 聊天机器人、自动化、WebUI 与有趣应用 · 更新时间：2026-12-19
 
 共收录 21 个项目，以下展示前 21 个。
 
 | 仓库 | Stars | 7天 | 30天 | 语言 | 简介 |
 |---|---:|---:|---:|---|---|
-| [deepfakes/faceswap](https://github.com/deepfakes/faceswap) | 57,644 | +0 | +29 | Python | Deepfakes Software For All |
-| [gradio-app/gradio](https://github.com/gradio-app/gradio) | 44,336 | +55 | +257 | Python | Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work! |
-| [academic/awesome-datascience](https://github.com/academic/awesome-datascience) | 30,419 | +13 | +73 | — | :memo: An awesome Data Science repository to learn and apply for real world problems. |
-| [photoprism/photoprism](https://github.com/photoprism/photoprism) | 40,554 | +18 | +95 | Go | AI-Powered Photos App 🌈💎✨ |
-| [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 22,408 | +312 | +2,245 | Python | 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。 |
-| [shap/shap](https://github.com/shap/shap) | 25,934 | +11 | +67 | Jupyter Notebook | A game theoretic approach to explain the output of any machine learning model. |
-| [marimo-team/marimo](https://github.com/marimo-team/marimo) | 24,005 | +0 | +413 | Python | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. |
-| [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3) | 14,992 | +32 | +122 | C++ | Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc. |
-| [amark/gun](https://github.com/amark/gun) | 19,175 | +3 | +12 | JavaScript | An open source cybersecurity protocol for syncing decentralized graph data. |
-| [aimacode/aima-python](https://github.com/aimacode/aima-python) | 8,907 | +4 | +0 | Jupyter Notebook | Python implementations of the algorithms of Russell and Norvig's "Artificial Intelligence: A Modern Approach" |
-| [miurla/morphic](https://github.com/miurla/morphic) | 9,428 | +17 | +92 | TypeScript | An AI-powered search engine with a generative UI |
-| [CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) | 7,430 | +370 | +612 | TypeScript | SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. |
+| [deepfakes/faceswap](https://github.com/deepfakes/faceswap) | 57,645 | +0 | +33 | Python | Deepfakes Software For All |
+| [gradio-app/gradio](https://github.com/gradio-app/gradio) | 44,340 | +57 | +257 | Python | Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work! |
+| [academic/awesome-datascience](https://github.com/academic/awesome-datascience) | 30,422 | +15 | +78 | — | :memo: An awesome Data Science repository to learn and apply for real world problems. |
+| [photoprism/photoprism](https://github.com/photoprism/photoprism) | 40,553 | +17 | +90 | Go | AI-Powered Photos App 🌈💎✨ |
+| [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 22,466 | +327 | +2,240 | Python | 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。 |
+| [shap/shap](https://github.com/shap/shap) | 25,936 | +12 | +63 | Jupyter Notebook | A game theoretic approach to explain the output of any machine learning model. |
+| [marimo-team/marimo](https://github.com/marimo-team/marimo) | 24,008 | +0 | +386 | Python | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. |
+| [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3) | 14,996 | +33 | +121 | C++ | Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc. |
+| [amark/gun](https://github.com/amark/gun) | 19,176 | +2 | +14 | JavaScript | An open source cybersecurity protocol for syncing decentralized graph data. |
+| [aimacode/aima-python](https://github.com/aimacode/aima-python) | 8,909 | +5 | +0 | Jupyter Notebook | Python implementations of the algorithms of Russell and Norvig's "Artificial Intelligence: A Modern Approach" |
+| [miurla/morphic](https://github.com/miurla/morphic) | 9,430 | +17 | +90 | TypeScript | An AI-powered search engine with a generative UI |
+| [CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) | 7,463 | +356 | +638 | TypeScript | SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. |
 | [olistic/warriorjs](https://github.com/olistic/warriorjs) | 9,539 | +0 | +0 | TypeScript | 🏰 An exciting game of programming and Artificial Intelligence |
-| [alirezamika/autoscraper](https://github.com/alirezamika/autoscraper) | 8,168 | +9 | +71 | Python | A Smart, Automatic, Fast and Lightweight Web Scraper for Python |
-| [speedyapply/2027-AI-College-Jobs](https://github.com/speedyapply/2027-AI-College-Jobs) | 6,755 | +45 | +103 | — | 2027 AI/ML internship & new graduate job list updated daily |
-| [sindresorhus/awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | 6,536 | +6 | +37 | — | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS] |
-| [nguyenphutrong/quotio](https://github.com/nguyenphutrong/quotio) | 4,936 | +8 | +21 | Rust | Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions – with real-time quota tracking and smart auto-failover for AI coding tools like Claude Code, OpenCode, and Droid. |
-| [tensorforce/tensorforce](https://github.com/tensorforce/tensorforce) | 3,303 | +0 | +1 | Python | Tensorforce: a TensorFlow library for applied reinforcement learning |
-| [Farama-Foundation/ViZDoom](https://github.com/Farama-Foundation/ViZDoom) | 2,114 | +0 | +0 | C++ | Reinforcement Learning environments based on the 1993 game Doom :godmode: |
-| [zslucky/awesome-AI-books](https://github.com/zslucky/awesome-AI-books) | 1,854 | +3 | +14 | Jupyter Notebook | Some awesome AI related books and pdfs for learning and downloading, also apply some playground models for learning |
+| [alirezamika/autoscraper](https://github.com/alirezamika/autoscraper) | 8,168 | +7 | +70 | Python | A Smart, Automatic, Fast and Lightweight Web Scraper for Python |
+| [speedyapply/2027-AI-College-Jobs](https://github.com/speedyapply/2027-AI-College-Jobs) | 6,761 | +48 | +107 | — | 2027 AI/ML internship & new graduate job list updated daily |
+| [sindresorhus/awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | 6,537 | +5 | +37 | — | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS] |
+| [nguyenphutrong/quotio](https://github.com/nguyenphutrong/quotio) | 4,936 | +9 | +22 | Rust | Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions – with real-time quota tracking and smart auto-failover for AI coding tools like Claude Code, OpenCode, and Droid. |
+| [tensorforce/tensorforce](https://github.com/tensorforce/tensorforce) | 3,303 | +1 | +1 | Python | Tensorforce: a TensorFlow library for applied reinforcement learning |
+| [Farama-Foundation/ViZDoom](https://github.com/Farama-Foundation/ViZDoom) | 2,114 | +1 | +0 | C++ | Reinforcement Learning environments based on the 1993 game Doom :godmode: |
+| [zslucky/awesome-AI-books](https://github.com/zslucky/awesome-AI-books) | 1,854 | +4 | +14 | Jupyter Notebook | Some awesome AI related books and pdfs for learning and downloading, also apply some playground models for learning |
 | [elastic/elastic-labs](https://github.com/elastic/elastic-labs) | 1,146 | +2 | +5 | Jupyter Notebook | Notebooks & Example Apps for Search, Observability, and Security with Elasticsearch |
