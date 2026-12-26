@@ -1,34 +1,34 @@
 # Research & Papers
 
-> 论文实现、研究复现与技术综述 · 更新时间：2026-12-25
+> 论文实现、研究复现与技术综述 · 更新时间：2026-12-26
 
 共收录 28 个项目，以下展示前 28 个。
 
 | 仓库 | Stars | 7天 | 30天 | 语言 | 简介 |
 |---|---:|---:|---:|---|---|
-| [google-research/google-research](https://github.com/google-research/google-research) | 39,905 | +102 | +620 | Jupyter Notebook | Google Research |
-| [microsoft/AirSim](https://github.com/microsoft/AirSim) | 18,708 | +22 | +71 | C++ | Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research |
-| [carla-simulator/carla](https://github.com/carla-simulator/carla) | 14,895 | +50 | +190 | C++ | Open-source simulator for autonomous driving research. |
-| [jindongwang/transferlearning](https://github.com/jindongwang/transferlearning) | 14,382 | +0 | +0 | Python | Transfer learning / domain adaptation / domain generalization / multi-task learning etc. Papers, codes, datasets, applications, tutorials.-迁移学习 |
-| [bharathgs/Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) | 16,795 | +7 | +20 | — | A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. |
+| [google-research/google-research](https://github.com/google-research/google-research) | 39,921 | +105 | +448 | Jupyter Notebook | Google Research |
+| [microsoft/AirSim](https://github.com/microsoft/AirSim) | 18,711 | +28 | +72 | C++ | Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research |
+| [carla-simulator/carla](https://github.com/carla-simulator/carla) | 14,899 | +49 | +188 | C++ | Open-source simulator for autonomous driving research. |
+| [jindongwang/transferlearning](https://github.com/jindongwang/transferlearning) | 14,383 | +0 | +0 | Python | Transfer learning / domain adaptation / domain generalization / multi-task learning etc. Papers, codes, datasets, applications, tutorials.-迁移学习 |
+| [bharathgs/Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) | 16,795 | +7 | +22 | — | A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc. |
 | [ritchieng/the-incredible-pytorch](https://github.com/ritchieng/the-incredible-pytorch) | 12,671 | +2 | +4 | — | The Incredible PyTorch: a curated list of tutorials, papers, projects, communities and more relating to PyTorch. |
-| [dair-ai/AI-Papers-of-the-Week](https://github.com/dair-ai/AI-Papers-of-the-Week) | 13,453 | +13 | +80 | — | 🔥Highlighting the top ML papers every week. |
-| [lucidrains/denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch) | 10,732 | +4 | +3 | Python | Implementation of Denoising Diffusion Probabilistic Model in Pytorch |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | 5,449 | +63 | +384 | Python | Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI. |
-| [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) | 7,884 | +9 | +0 | Cuda | Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro. |
+| [dair-ai/AI-Papers-of-the-Week](https://github.com/dair-ai/AI-Papers-of-the-Week) | 13,455 | +15 | +77 | — | 🔥Highlighting the top ML papers every week. |
+| [lucidrains/denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch) | 10,734 | +6 | +3 | Python | Implementation of Denoising Diffusion Probabilistic Model in Pytorch |
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | 5,457 | +63 | +359 | Python | Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI. |
+| [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) | 7,885 | +8 | +0 | Cuda | Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro. |
 | [flashlight/wav2letter](https://github.com/flashlight/wav2letter) | 6,441 | +0 | +0 | C++ | Facebook AI Research's Automatic Speech Recognition Toolkit |
-| [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) | 4,829 | +35 | +130 | Shell | 📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI. |
-| [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin) | 5,204 | +2 | +1 | Python | A PyTorch Library for Accelerating 3D Deep Learning Research |
-| [mujocolab/mjlab](https://github.com/mujocolab/mjlab) | 3,580 | +20 | +119 | Python | Isaac Lab API, powered by MuJoCo-Warp, for RL and robotics research |
-| [enactic/openarm](https://github.com/enactic/openarm) | 3,801 | +18 | +79 | MDX | A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments. |
-| [M-3LAB/awesome-industrial-anomaly-detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) | 3,909 | +7 | +39 | — | Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。 |
-| [MLNLP-World/Top-AI-Conferences-Paper-with-Code](https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code) | 2,744 | +3 | +16 | — | MLNLP：本仓库整理人工智能会议（如 ACL、EMNLP、NAACL、COLING、AAAI、IJCAI、ICLR、NeurIPS、ICML 等）中开源代码的论文。 |
-| [MaximeVandegar/Papers-in-100-Lines-of-Code](https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code) | 2,924 | +3 | +6 | Python | Implementation of papers in 100 lines of code. |
-| [wq2012/awesome-diarization](https://github.com/wq2012/awesome-diarization) | 1,923 | +3 | +7 | — | A curated list of awesome Speaker Diarization papers, libraries, datasets, and other resources. |
-| [open-thought/reasoning-gym](https://github.com/open-thought/reasoning-gym) | 1,579 | +8 | +22 | Python | [NeurIPS 2025 Spotlight] Reasoning Environments for Reinforcement Learning with Verifiable Rewards |
+| [Astrosp/Awesome-OSINT-List](https://github.com/Astrosp/Awesome-OSINT-List) | 4,835 | +37 | +131 | Shell | 📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI. |
+| [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin) | 5,205 | +3 | +0 | Python | A PyTorch Library for Accelerating 3D Deep Learning Research |
+| [mujocolab/mjlab](https://github.com/mujocolab/mjlab) | 3,584 | +23 | +117 | Python | Isaac Lab API, powered by MuJoCo-Warp, for RL and robotics research |
+| [enactic/openarm](https://github.com/enactic/openarm) | 3,801 | +16 | +74 | MDX | A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments. |
+| [M-3LAB/awesome-industrial-anomaly-detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) | 3,910 | +7 | +40 | — | Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。 |
+| [MLNLP-World/Top-AI-Conferences-Paper-with-Code](https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code) | 2,744 | +3 | +15 | — | MLNLP：本仓库整理人工智能会议（如 ACL、EMNLP、NAACL、COLING、AAAI、IJCAI、ICLR、NeurIPS、ICML 等）中开源代码的论文。 |
+| [MaximeVandegar/Papers-in-100-Lines-of-Code](https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code) | 2,925 | +3 | +7 | Python | Implementation of papers in 100 lines of code. |
+| [wq2012/awesome-diarization](https://github.com/wq2012/awesome-diarization) | 1,923 | +2 | +5 | — | A curated list of awesome Speaker Diarization papers, libraries, datasets, and other resources. |
+| [open-thought/reasoning-gym](https://github.com/open-thought/reasoning-gym) | 1,583 | +12 | +26 | Python | [NeurIPS 2025 Spotlight] Reasoning Environments for Reinforcement Learning with Verifiable Rewards |
 | [guochengqian/Magic123](https://github.com/guochengqian/Magic123) | 1,626 | +1 | +5 | Jupyter Notebook | [ICLR'24] Official PyTorch Implementation of Magic123: One Image to High-Quality 3D Object Generation Using Both 2D and 3D Diffusion Priors |
-| [haidog-yaqub/MeanFlow](https://github.com/haidog-yaqub/MeanFlow) | 1,234 | +2 | +14 | Python | PyTorch implementation of MeanFlow & iMF (one-step generative modeling). |
-| [Lakonik/LakonLab](https://github.com/Lakonik/LakonLab) | 645 | +3 | +52 | Python | Official implementation of pi-H3, AsymFlow, pi-Flow, GMFlow |
+| [haidog-yaqub/MeanFlow](https://github.com/haidog-yaqub/MeanFlow) | 1,234 | +2 | +15 | Python | PyTorch implementation of MeanFlow & iMF (one-step generative modeling). |
+| [Lakonik/LakonLab](https://github.com/Lakonik/LakonLab) | 647 | +4 | +41 | Python | Official implementation of pi-H3, AsymFlow, pi-Flow, GMFlow |
 | [aimagelab/multimodal-garment-designer](https://github.com/aimagelab/multimodal-garment-designer) | 446 | +0 | +0 | Python | [ICCV 2023] This is the official repository for the paper "Multimodal Garment Designer: Human-Centric Latent Diffusion Models for Fashion Image Editing" |
 | [AlonzoLeeeooo/awesome-image-inpainting-studies](https://github.com/AlonzoLeeeooo/awesome-image-inpainting-studies) | 400 | +0 | +0 | TeX | A collection of awesome image inpainting studies. |
 | [zju-pi/diff-sampler](https://github.com/zju-pi/diff-sampler) | 363 | +0 | +0 | Jupyter Notebook | An open-source toolbox for fast sampling of diffusion models. Official implementations of our works published in ICML'24, NeurIPS'24, CVPR'24, J. Stat. Mech'25. |
